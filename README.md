@@ -17,7 +17,7 @@
 2. 用 [7-Zip](https://www.7-zip.org/) 打开 `.001`，选择「解压」。软件会自动读取 `.002`。
 3. 在解压后的文件夹里双击 `AstraAtlas.exe`，选好画质，点击「进入岁陆」。
 
-可用 [SHA256SUMS.txt](https://github.com/binaryaoucstics-lang/Astra-Strata-Daylight/releases/download/v0.12/SHA256SUMS.txt) 核对两个分卷。GitHub 自动生成的 **Source code** 下载项仅包含仓库说明，游戏请下载上面的两个分卷。
+可用 [SHA256SUMS.txt](https://github.com/binaryaoucstics-lang/Astra-Strata-Daylight/releases/download/v0.12/SHA256SUMS.txt) 核对两个分卷。GitHub 自动生成的 **Source code** 下载项仅包含说明文档和许可证，游戏请下载上面的两个分卷。
 
 ## 第一次探索
 
@@ -25,4 +25,8 @@
 - 按 **M** 打开地图，输入 **168**，按 **Enter** 到「绿廊入荒」。
 - 按 **R** 选择河流，按空格顺流飞行。按 **H** 查看帮助，按 **F2** 调整画质和天气。
 
-更多操作见游戏目录里的《使用指南.md》。第三方素材和组件的许可说明随包附在 `licenses` 和 `NVIDIA` 目录中。
+更多操作见游戏目录里的《使用指南.md》。
+
+## 许可证
+
+岁陆日光版的自有软件和文档采用 [Apache License 2.0](LICENSE)。第三方组件和素材遵循各自的许可条款，详见游戏目录中的 `licenses` 和 `NVIDIA`。
